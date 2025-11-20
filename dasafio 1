@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Meu Primeiro Site</title>
+</head>
+<body>
+
+    <h1>Bem-vindo ao Meu Site</h1>
+    <h2>Explorando Tags HTML</h2>
+    <h3>Aprendizado na prática</h3>
+    <h4>HTML básico</h4>
+    <h5>Estrutura simples</h5>
+    <h6>Detalhes finais</h6>
+
+    <p>Este texto é um exemplo simples para demonstrar várias <strong>tags HTML</strong> aprendidas no curso.  
+       Aqui vai um <mark>destaque importante</mark>: aprender HTML abre as portas para tudo no desenvolvimento web.</p>
+
+    <p>Também podemos usar <i>itálico</i>, <u>sublinhado</u> e até deixar algo <small>pequenininho</small> quando necessário.</p>
+
+    <p>A fórmula da água é H<sub>2</sub>O e potência é representada assim: 2<sup>10</sup>.</p>
+
+    <hr>
+
+    <h2>Listas Organizadas</h2>
+    <ol>
+        <li>Primeiro item</li>
+        <li>Segundo item</li>
+        <li>Terceiro item</li>
+    </ol>
+
+    <h2>Listas Não Organizadas</h2>
+    <ul>
+        <li>Item A</li>
+        <li>Item B</li>
+        <li>Item C</li>
+    </ul>
+
+    <hr>
+
+    <h2>Link e Abreviações</h2>
+    <p>Visite o site da 
+        <a href="https://www.w3schools.com" target="_blank">W3Schools</a> 
+        para aprender mais sobre HTML.
+    </p>
+
+    <p>A linguagem <abbr title="HyperText Markup Language">HTML</abbr> é essencial para web.</p>
+
+    <hr>
+
+    <h2>Texto deletado e fonte</h2>
+    <p>
+        Aqui temos um texto <del>removido</del> e outro com estilo de 
+        <font color="blue" size="4">fonte colorida</font> (tag antiga, mas pedida no desafio).
+    </p>
+
+    <hr>
+
+    <h2>Citação</h2>
+    <blockquote>
+        “Programar é transformar café em código.”
+    </blockquote>
+
+</body>
+</html>
